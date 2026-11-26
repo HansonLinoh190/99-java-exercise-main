@@ -1,0 +1,7 @@
+Hello, Thanks for the chance to take this exercise and test,
+I really appreciate how this test expose me to create and set up gradle,
+using jakarta language, using DataGrip to create and connect a database,
+and work with API. honestly, i assisted by Artificial Intelligence in working
+this case, however i still learn a lot by analysing the Artificial intelligence response.
+the listing service really serve as a starting points that is very valuable as its structure is
+similar to the user-service. once again, thanks a lot for the experience all of you have given to me.

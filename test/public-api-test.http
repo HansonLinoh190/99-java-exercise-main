@@ -1,0 +1,18 @@
+GET http://localhost:8080/public-api/listings?userId=1
+
+###
+GET http://localhost:8080/public-api/listings
+
+###
+POST http://localhost:8080/public-api/listings
+Content-Type: application/json
+
+{"userId" :  1, "listingType" :  "rent", "price" : 4500000}
+
+###
+POST http://localhost:8080/public-api/users
+Content-Type: application/json
+
+{"name" : "Sutan Sjahrir"}
+
+###

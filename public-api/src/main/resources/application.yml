@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+services:
+  listing:
+    url: http://localhost:8081
+  user:
+    url: http://localhost:8082

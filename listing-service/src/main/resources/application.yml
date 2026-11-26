@@ -1,0 +1,17 @@
+server:
+  address: 0.0.0.0
+  port: 8081
+
+spring:
+  datasource:
+    url: "jdbc:h2:file:C:/Users/ASUS/99-exercise/listings;AUTO_SERVER=TRUE"
+    username: "test"
+    password: "test"
+    driverClassName: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+  flyway:
+    enabled: true

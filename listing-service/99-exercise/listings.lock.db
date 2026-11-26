@@ -1,0 +1,6 @@
+#FileLock
+#Thu Nov 26 00:18:45 WIB 2026
+hostName=Hanson-PC2
+id=1a213b7810c6cb9a136aa09513d61f1a2e5cf4d6bf5
+method=file
+server=192.168.100.27\:51875

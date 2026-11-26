@@ -1,0 +1,13 @@
+GET http://localhost:8081/listings?userId=1
+
+###
+GET http://localhost:8081/listings
+
+###
+
+###
+POST http://localhost:8081/listings
+Content-Type: application/x-www-form-urlencoded
+
+userId=1&listingType=rent&price=450000
+
